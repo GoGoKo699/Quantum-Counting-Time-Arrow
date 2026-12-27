@@ -6,7 +6,7 @@ A path can carry a sign even though click probabilities cannot be negative. The 
 
 ## A pair of physical operations
 
-Fix $`k\ge1`$ and $`D\ge 3k`$. Use a real Hilbert–Schmidt orthonormal basis of Hermitian matrices in dimension $`d`$ with $`D=d^2`$. Take the first vector $`e_0=I_d/\sqrt d`$. Equivalently, for the classical construction use $`D=m`$ and the normalized all-ones vector followed by any orthonormal complement. Put $`P=e_0e_0^{\mathsf T}`$. This map resets a normalized state to the uniform state.
+Fix $`k\ge1`$ and $`D\ge 3k`$. Use a real Hilbert–Schmidt orthonormal basis of Hermitian matrices in dimension $`d`$ with $`D=d^2`$. Take the first vector $`e_0=I_d/\sqrt d`$. Equivalently, for the classical construction use $`D=m`$ and the normalized all-ones vector followed by any orthonormal complement. Put $`P=e_{0}e_{0}^{\mathsf T}`$. This map resets a normalized state to the uniform state.
 
 Choose the following distinct coordinates, with any others unused.
 
@@ -71,7 +71,7 @@ The shortest walk contributing to the difference has $`4k`$ steps. It enters the
 \begin{aligned}
 &(-1)^k\frac{(\delta t)^{4k}}{2^{2k}}
  \left(\prod_{i=1}^{2k} a_i^2\right)\\
-&\quad{}\times x_1 x_{2k}
+&\quad{}\times x_{1} x_{2k}
  \prod_{i=1}^{2k-1}(x_i-x_{i+1}) .
 \end{aligned}
 ```
@@ -83,7 +83,7 @@ All omitted terms are of order $`t^{4k+1}`$ or higher. The coefficient is nonzer
 For efficiency $`\eta`$ replace $`u_i`$ by $`1+\eta(u_i-1)`$. Put $`b_i=\eta(u_i-1)/2`$, so $`a_i=1+b_i`$ and $`x_i=b_i/a_i`$. The field product in the preceding display, including the factors $`a_i^2`$, simplifies exactly to
 
 ```math
-b_1 b_{2k}\prod_{i=1}^{2k-1}(b_i-b_{i+1}).
+b_{1} b_{2k}\prod_{i=1}^{2k-1}(b_i-b_{i+1}).
 ```
 
 Its degree is $`q=2k+1`$. By joint analyticity the coefficient of $`\eta^q`$ is therefore nonzero for every sufficiently small fixed positive $`t`$. The [moment argument](loss.md) excludes every smaller degree for all partitions, including finer ones. Choose such a duration before taking the low-efficiency limit. This is the matching count schedule in the trial-cost theorem.

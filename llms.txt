@@ -1,0 +1,19 @@
+# Quantum Counting Time Arrow
+
+A scalar stationary click record can hide its direction in every short list of counts. The dimension controlling the sharp bounds is the number of real linear coordinates, d² quantum or m classical. The number of windows and the order of the first asymmetric correlation are different resources.
+
+## Reading routes
+
+- [Start with the three qutrit examples](README.md)
+- [Define stationarity, reversal, recorded events and timing](science/model.md)
+- [Prove both sharp window bounds](science/window-bound.md)
+- [Build the source that needs all the windows](science/sources.md)
+- [Impose independent Poisson counts on every short partition](science/poisson.md)
+- [Find the maximum factorial order even with only two windows](science/moment-order.md)
+- [Derive the low-efficiency trial cost with all timestamps](science/loss.md)
+- [Compare earlier theorems](references/RELATED_WORK.md)
+- [Study the counting equation](learning/COUNTING_BRIDGE.md)
+- [Follow the learning map](learning/MILESTONES.md)
+- [Run the finite examples](verification/README.md)
+
+Reverse both widths and reports. Each gap is a window. Agreement is for every duration and the entire joint law. Direction refers to the observed record, separately from thermodynamic dissipation. Sharpness permits unresolved groups of jumps. The trial law fixes the source and horizon and takes efficiency to zero. Its constants do not promise practical detection.

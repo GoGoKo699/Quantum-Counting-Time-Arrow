@@ -17,7 +17,7 @@ For completeness, when the general bound allows only one window before a Poisson
 
 ## A source at equality
 
-Use an orthonormal Hermitian basis in Hilbert–Schmidt coordinates with $`e_0=I_d/\sqrt d`$. All other coordinates are traceless. The classical version uses an orthonormal basis with the normalized all-ones vector first. The physical stationary state is uniform. In scalar products its normalization cancels that of the trace row, so we can use $`e_0`$ and $`e_0^{\mathsf{T}}`$ at the two ends. Write $`P=e_0e_0^{\mathsf{T}}`$.
+Use an orthonormal Hermitian basis in Hilbert–Schmidt coordinates with $`e_0=I_d/\sqrt d`$. All other coordinates are traceless. The classical version uses an orthonormal basis with the normalized all-ones vector first. The physical stationary state is uniform. In scalar products its normalization cancels that of the trace row, so we can use $`e_0`$ and $`e_0^{\mathsf{T}}`$ at the two ends. Write $`P=e_{0}e_{0}^{\mathsf{T}}`$.
 
 Choose the following additional distinct basis vectors.
 

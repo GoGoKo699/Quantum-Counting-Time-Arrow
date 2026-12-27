@@ -137,6 +137,8 @@ Finally the Hellinger affinity $`1-H^2`$ multiplies across independent trials. T
 
 The [Poisson family](poisson.md#the-first-reversal-signal) has $`B`$ hidden adjacent windows. On $`B+1`$ windows of widths $`(2,1,\ldots,1)`$ the alternating-field difference has first nonzero power $`\eta^{B+2}`$. This is precisely a nonzero homogeneous term on that schedule. For example, when $`B=2`$ a qutrit can require order $`\eta^{-4}`$ trials without dark counts and order $`\eta^{-8}`$ at fixed positive background.
 
-The [folded sources](sources.md) address the more general [reversal bound](window-bound.md). The same criterion applies whenever their schedule has a nonzero order-$`q`$ difference. A threshold for the number of windows alone does not establish such a coefficient.
+The [sources that require every window](sources.md#what-survives-thinning) have a nonzero order-$`2k+1`$ term for sufficiently short equal widths. The [two-window chain](moment-order.md#seeing-the-difference-with-two-totals) can have a much later first signal.
+
+More generally the proof from the Janossy expansion onward needs only equality of factorial densities below the chosen order. Thus one may replace $`B+2`$ by the actual first differing order $`q`$ throughout that argument. The [moment theorem](moment-order.md) proves existence of a matching finite partition for every irreversible source in the finite-dimensional model.
 
 [Observation model](model.md) · [Return to the project](../README.md)

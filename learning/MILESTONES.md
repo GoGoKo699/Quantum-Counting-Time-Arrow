@@ -118,7 +118,9 @@ Builds on M13 and M16 · [Alternating pencil](../science/window-bound.md#the-alt
 
 Use finite powers, field interpolation and a basis of reachable columns to retain a distinguishing product. Choose a positive direction for the first nonzero width polynomial. This explains why the theorem is constructive when the source matrices are known exactly.
 
-Builds on M11, M14 and M17 · [Finding a witness](../science/model.md#finding-a-witness-from-exact-matrices)
+Apply the growth argument to two arbitrary four-state counters. Find the two independent output rows that would have to vanish on all columns reached through two windows. Then check why a single rate class gives Poisson arrivals in the all-jump model.
+
+Builds on M11, M14 and M17 · [Comparing two counters](../science/comparing-counters.md) · [Finding a witness](../science/model.md#finding-a-witness-from-exact-matrices)
 
 ### M19 · Can signed coordinates describe positive operations?
 

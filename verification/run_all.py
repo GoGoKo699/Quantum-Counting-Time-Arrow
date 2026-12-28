@@ -256,7 +256,41 @@ def verify(kind, n):
           f"min Choi eigenvalue={quantum:.3g}  PGF gap={value:.4E}")
 
 
+def compare_cycles():
+    """Check all two-window Taylor coefficients for small directed cycles.
+
+    Transposing the stationary process reverses the direction. At integer
+    fields 0,...,7 the powers span every field by polynomial interpolation.
+    Cayley-Hamilton on each direct sum bounds the required powers by seven.
+    """
+    for exits, expect in [([1, 2, 3, 4], True), ([2, 1, 1, 1], False),
+                          ([1, 1, 1, 1], False)]:
+        r = np.diag(exits).astype(object)
+        p = np.array([12 // x for x in exits], dtype=object)
+        jumps = [np.roll(r, step, axis=0) for step in (1, -1)]
+        check(all(not ((j - r) @ p).any() for j in jumps), "nonstationary")
+        one = set()
+        two = False
+        actions = []
+        for u in range(8):
+            powers = [np.eye(4, dtype=object) for j in jumps]
+            for _ in range(8):
+                actions.append(powers)
+                powers = [(u*j - r) @ a for j, a in zip(jumps, powers)]
+        for a, b in actions:
+            v, w = a @ p, b @ p
+            check(sum(v) == sum(w), "one window distinguishes reversal")
+            one.add((tuple(v), tuple(w)))
+        for c, d in actions:
+            left, right = c.sum(axis=0), d.sum(axis=0)
+            if any(left @ v != right @ w for v, w in one):
+                two = True
+                break
+        check(two == expect, ("two-window comparison", exits))
+
+
 if __name__ == "__main__":
+    compare_cycles()
     for family in ("reversal", "poisson"):
         for index in range(1, 6):
             verify(family, index)

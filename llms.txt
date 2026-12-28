@@ -4,6 +4,8 @@ A scalar stationary click record can hide its direction in every short list of c
 
 ## Reading routes
 
+- [Compare two four-state counters and recover information about equal exit rates](science/comparing-counters.md)
+
 - [Start with the three qutrit examples](README.md)
 - [Define stationarity, reversal, recorded events and timing](science/model.md)
 - [Prove both sharp window bounds](science/window-bound.md)

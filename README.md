@@ -30,6 +30,12 @@ The first and third rows apply to irreversible records, possible for $`D\ge3`$. 
 
 The source evolves autonomously. A single detector pools the observed jumps into one stream. The constructions allow several physical transitions to produce the same click. They work even with a rapidly relaxing, self-adjoint unconditional generator. Reversing the observed list tests a property of the record. It does not measure heat production.
 
+## Comparing two devices
+
+[Two adjacent windows suffice](science/comparing-counters.md) to compare any two stationary four-state counters, allowing all choices of widths. When one exit rate belongs to a single state and the other to three, even one-window laws determine the entire record once those multiplicities are known.
+
+[Quantum Heat Current Reconstruction](https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction) supplies a four-level thermal example where the same sampled quantum channel hides two different currents. With a separate detector that pools all energy-changing jumps, even the probabilities of no clicks separate the example. The thermal analysis uses the rate classes recovered here to handle repeated exits at that calibration.
+
 ## Where the bounds come from
 
 1. [Observation model](science/model.md) shows how a complete count distribution becomes a matrix product with one adjustable variable per window.

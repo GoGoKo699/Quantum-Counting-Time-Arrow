@@ -2,6 +2,10 @@
 
 [Overview](../README.md) · [Bibliography](references.bib) · [Model](../science/model.md)
 
+## Comparing different sources
+
+The [two-source theorem](../science/comparing-counters.md) uses the existing growth lemma with two independent output constraints. The [four-level heat example](https://github.com/GoGoKo699/Quantum-Heat-Current-Reconstruction/blob/92b08fbfae323f25b4e5dd65796b458f6bd1e7ce/science/resonance.md) supplies the thermal calibration and the collision at a fixed lag. That example originally measures the system only. Adding a separate stationary count experiment changes the data. The thermal project treats bath assignments and current identification. This project derives the window bound and the information retained when exits coincide.
+
 ## Time asymmetry in a single stream
 
 [Koch and colleagues](https://doi.org/10.1103/PhysRevLett.107.023601) observed time asymmetry in three-photon correlations from a strongly driven atom–cavity system. This is a concrete example of the first order at which a stationary scalar record can differ from its reflection. The [factorial-order theorem](../science/moment-order.md) asks the converse question. How late can the first difference occur if only the size of the source is specified?

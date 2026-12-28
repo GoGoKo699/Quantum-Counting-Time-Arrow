@@ -9,6 +9,8 @@ python verification/run_all.py
 
 The script prints 17 rows. It checks the [reversal sources](../science/sources.md) for k from 1 through 5, the [Poisson examples](../science/poisson.md) for B from 1 through 5 and the [moment-order chains](../science/moment-order.md) for D from 3 through 9. The column `n` gives k, B or the active chain dimension D, respectively. A failed check raises an exception.
 
+Before printing the table, the script compares clockwise and counterclockwise four-state cycles with integer arithmetic. Distinct exits reveal reversal in two windows. A triple and a singleton give the same record in both directions, as do four equal exits. Powers zero through seven on the direct sum and eight interpolation fields per block test all widths. Field values outside the probability-generating interval are used only for polynomial arithmetic. These examples check the [comparison proof](../science/comparing-counters.md) against a false one-window rule.
+
 ## What the rows mean
 
 | Output | Interpretation |

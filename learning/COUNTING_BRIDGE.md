@@ -6,6 +6,12 @@ A detector saves two totals, one from each half of a run. The first half has no 
 
 One run is ambiguous. The useful question is whether repeated runs make that ordered pattern more likely than its reflection. Sometimes even the complete two-window distribution is identical in both directions, whatever widths we choose. The source can still leave evidence in a longer list.
 
+## From energy exchange to an unmarked click
+
+For the [four-state comparison](../science/comparing-counters.md), use the [published review, PRX Quantum 5, 020201 (2024)](https://www.pas.rochester.edu/~gtlandi/download/prxquantum.5.020201.pdf#page=24). In equations (115)–(116), replace the phase weight by u on every transition that changes the energy. Leave it at one on elastic events. The thermal pairing discussed around equation (338) constrains rates even though the observer loses the direction and energy of each jump.
+
+Compare two different questions. Setting u to zero asks for an empty interval. Giving a downward and upward jump opposite energy weights would instead measure a signed current. Here a state with exit rate a survives an empty interval of length t with probability exp(−at). Equal rates hide the individual state, while two consecutive transitions within a pair reveal the product of its rates.
+
 ## One review to start from
 
 Gabriel T. Landi, Michael J. Kewming, Mark T. Mitchison and Patrick P. Potts, [*Current fluctuations in open quantum systems: Bridging the gap between quantum continuous measurements and full counting statistics*](https://arxiv.org/pdf/2303.04270), arXiv 2303.04270v5.

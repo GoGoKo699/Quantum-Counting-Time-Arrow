@@ -4,11 +4,17 @@ A detector records the clicks of a stationary quantum source. Someone plays the 
 
 **A three-level source can hide the direction in every five-window experiment. Six windows always suffice if the record has a direction at all.** A different three-level source needs only two windows, yet becomes much harder to distinguish as the detector loses clicks.
 
+## How long must one source run?
+
+**One uninterrupted run and repeated independent trials have the same scaling with detector efficiency.** For the three-level source with the weakest directional signal, a detector of efficiency $`\eta`$ needs time of order $`\eta^{-15}`$ without background clicks. At a fixed positive background rate the order rises to $`\eta^{-30}`$. This holds even if the detector saves every timestamp.
+
+The [duration theorem](science/uninterrupted.md) applies when the unobserved dynamics relax exponentially to a unique full-rank stationary state. For the source above, take two short equal windows and count ordered selections of eight distinct events from the first and seven from the second. Repeat the two-window pattern without a break. Averaging that statistic attains the optimal order. [A stationary mixture](science/uninterrupted.md#why-relaxation-matters) shows what can fail without relaxation.
+
 ## Three ways to hide a direction
 
-These are three different qutrit sources. Every trial counts. The last column gives the order of the number of independent trials required for constant error as detection efficiency $`\eta`$ goes to zero, at fixed duration with no background clicks.
+These are three different qutrit sources. Every trial counts. The last column gives the order of the duration of one run, or the number of independent fixed-duration trials, required for constant error as detection efficiency $`\eta`$ goes to zero with no background clicks.
 
-| Source | Windows needed | First asymmetric correlation | Trials |
+| Source | Windows needed | First asymmetric correlation | Time or trials |
 | --- | ---: | ---: | ---: |
 | [Same laws forward and backward through five windows](science/sources.md) | 6 | 7th | $`\Theta(\eta^{-7})`$ |
 | [Independent Poisson counts through two windows](science/poisson.md) | 3 | 4th | $`\Theta(\eta^{-4})`$ |
@@ -42,6 +48,7 @@ The source evolves autonomously. A single detector pools the observed jumps into
 2. [Window bound](science/window-bound.md) proves that each additional hidden window consumes at least three new linear directions. An alternating form handles reversal.
 3. [Sharp sources](science/sources.md) builds a counter with two routes that cancel unless a window boundary separates their steps. [Poisson examples](science/poisson.md) impose the stronger requirement of exact independent counts.
 4. [First asymmetric moment](science/moment-order.md) counts click insertions instead of windows. [Detection cost](science/loss.md) relates their order to the information left after thinning, even with full timestamps.
+5. [One uninterrupted record](science/uninterrupted.md) compares two conditional predictions on the same long history and proves that consecutive blocks attain the bound without restarts.
 
 For a guided start, use the [counting bridge](learning/COUNTING_BRIDGE.md) and [30 milestones](learning/MILESTONES.md). See [related work](references/RELATED_WORK.md) for the distinction from earlier reversibility and identification results. The [reading guide](llms.txt) maps questions to proofs.
 

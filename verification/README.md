@@ -11,6 +11,17 @@ The script prints 17 rows. It checks the [reversal sources](../science/sources.m
 
 Before printing the table, the script compares clockwise and counterclockwise four-state cycles with integer arithmetic. Distinct exits reveal reversal in two windows. A triple and a singleton give the same record in both directions, as do four equal exits. Powers zero through seven on the direct sum and eight interpolation fields per block test all widths. Field values outside the probability-generating interval are used only for polynomial arithmetic. These examples check the [comparison proof](../science/comparing-counters.md) against a false one-window rule.
 
+## One uninterrupted record
+
+The script also runs four silent checks with rational arithmetic for the [duration theorem](../science/uninterrupted.md).
+
+1. For a directed three-state cycle with unequal transition rates, use rate-eight Poisson attempts to realize the observed and silent operations. For each of the 64 six-attempt mark sequences, the probability equals that of its reflection under the stationary reverse. At least one probability changes if the sequence is left in its original order.
+2. Evaluate the two predictors' gain identity at positive background and with one zero predicted rate. The latter case uses the stationary state as the arbitrary reset and has a nonzero rate correction.
+3. Verify the third-order slope of 2/3 in the [nonmixing example](../science/uninterrupted.md#why-relaxation-matters) before the two directions are mixed.
+4. For the qutrit chain, insert $`\eta J+\gamma I`$ directly into the density. At zero gaps all single-gap derivatives of the forward-minus-reverse difference vanish through order fourteen. At order fifteen the seventh and eighth gap derivatives equal $`\delta(\eta\delta/2)^{15}`$ and its negative. The script checks zero, equal-to-efficiency and dominant background rates.
+
+These tests check finite matrices and normalizations. Uniform control of arbitrarily long histories is established by the [predictor proof](../science/uninterrupted.md#uniform-bounds-in-time).
+
 ## What the rows mean
 
 | Output | Interpretation |

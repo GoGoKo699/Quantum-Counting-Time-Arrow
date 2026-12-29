@@ -96,3 +96,5 @@ The mean of the last interior gap $`\tau`$ in the first window is $`t/(a+2)`$ by
 This is nonzero for sufficiently small fixed widths. Thus the largest possible loss exponent already appears with the smallest possible number of distinguishing windows.
 
 Finally, for any fixed irreversible source a nonzero factorial measure difference is nonzero on some rectangle of time intervals. Refining all interval endpoints into one partition produces a nonzero count factorial moment of that order. This justifies the finite-partition assertion in the theorem. The partition attaining the best loss exponent need not be the coarsest one revealing any asymmetry.
+
+For the chain, the same two-window factorial statistic can be averaged over [one uninterrupted record](uninterrupted.md#achievability-without-restarts). In quantum dimension three, the chain length parameter is seven. Counting eight selected events before each boundary and seven after it gives the sharp duration exponents 15 and 30 at zero and fixed positive background, respectively.

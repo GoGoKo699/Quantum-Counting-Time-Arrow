@@ -289,7 +289,87 @@ def compare_cycles():
         check(two == expect, ("two-window comparison", exits))
 
 
+def uninterrupted_checks():
+    """Rational tests of reversal, predictor gains and the long-chain signal."""
+    from fractions import Fraction as Q
+    from itertools import product
+
+    # Uniformization at rate eight, with nonuniform stationary probabilities.
+    # A bit marks whether a potential jump gave an observed click.
+    rates = np.diag([1, 2, 3]).astype(object)
+    L = np.roll(rates, 1, axis=0) - rates
+    J = np.diag([0, 1, 2]).astype(object)
+    pi = np.array([Q(6, 11), Q(3, 11), Q(2, 11)], dtype=object)
+    check(not (L @ pi).any(), "stationary column")
+    I = np.eye(3, dtype=object)
+    B = Q(1, 3)*J + Q(1, 6)*I
+    forward = [I + Q(1, 8)*(L-B), Q(1, 8)*B]
+    reverse = [np.diag(pi) @ a.T @ np.diag(1/pi) for a in forward]
+    check(all((a >= 0).all() for a in forward + reverse), "step positivity")
+    check((sum(reverse).sum(axis=0) == 1).all(), "reverse normalization")
+
+    def probability(steps, word):
+        v = pi
+        for bit in word:
+            v = steps[bit] @ v
+        return sum(v)
+
+    unequal = False
+    for word in product((0, 1), repeat=6):
+        p = probability(forward, word)
+        check(p == probability(reverse, word[::-1]), "stationary reverse")
+        unequal |= (p != probability(reverse, word))
+    check(unequal, "all observed words accidentally symmetric")
+
+    # A predictor can assign zero rate to the next click. Complete such
+    # a reset with the stationary column, never divide by zero.
+    row = np.array([0, 1, 2], dtype=object)
+    for eta, dark in ((Q(1, 7), Q(0)), (Q(1, 10), Q(1, 3))):
+        def predictor(v):
+            signal = J @ v
+            lam = dark + eta*sum(signal)
+            after = (dark*v + eta*signal)/lam if lam else pi
+            gain = row @ (after-v)
+            cov = row @ signal - sum(signal)*(row @ v)
+            check(lam*gain == eta*cov, "gain normalization")
+            return lam, gain, cov
+        lv, gv, cv = predictor(pi)
+        lw, gw, cw = predictor(I[:, 0])
+        check(lv*(gv-gw) == eta*(cv-cw)+(lw-lv)*gw, "gain mismatch")
+        check((lw-lv)*gw != 0 or dark > 0, "zero-rate control is inactive")
+
+    # Unit-speed cycle with self-click rates (0,1,2).
+    cycle = np.roll(I, 1, axis=0) - I
+    init = np.array([Q(1, 3)]*3)
+    slope = sum(J @ J @ cycle @ J @ init - J @ cycle @ J @ J @ init)
+    check(slope == Q(2, 3), "third-order gap slope")
+
+    # Direct qutrit matrices in the nine orthonormal modes. Include the
+    # background in every insertion and allow all events between them.
+    S, V = modes("chain", 9)
+    P = np.zeros((9, 9), dtype=object)
+    P[0, 0] = 1
+    eye = np.eye(9, dtype=object)
+    delta = Q(1, 180)
+    drift = P + delta*S.astype(object) - eye
+    click = (P + delta*(S+V).astype(object))*Q(1, 2)
+    for eta, dark in ((Q(1, 3), Q(0)), (Q(1, 7), Q(1, 7)),
+                      (Q(1, 100), Q(2, 3))):
+        observed = eta*click + dark*eye
+        powers = [eye]
+        for _ in range(15):
+            powers.append(powers[-1] @ observed)
+        for degree in range(3, 16):
+            for split in range(1, degree):
+                a, b = powers[split], powers[degree-split]
+                gap = (b @ drift @ a - a @ drift @ b)[0, 0]
+                sign = (split == 7) - (split == 8) if degree == 15 else 0
+                expected = sign*delta*(eta*delta/2)**15
+                check(gap == expected, ("observed gap", degree, split))
+
+
 if __name__ == "__main__":
+    uninterrupted_checks()
     compare_cycles()
     for family in ("reversal", "poisson"):
         for index in range(1, 6):

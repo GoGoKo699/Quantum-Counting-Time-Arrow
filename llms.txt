@@ -13,9 +13,10 @@ A scalar stationary click record can hide its direction in every short list of c
 - [Impose independent Poisson counts on every short partition](science/poisson.md)
 - [Find the maximum factorial order even with only two windows](science/moment-order.md)
 - [Derive the low-efficiency trial cost with all timestamps](science/loss.md)
+- [Find the duration of one uninterrupted stationary record, including the filter converse and the nonmixing counterexample](science/uninterrupted.md)
 - [Compare earlier theorems](references/RELATED_WORK.md)
 - [Study the counting equation](learning/COUNTING_BRIDGE.md)
 - [Follow the learning map](learning/MILESTONES.md)
 - [Run the finite examples](verification/README.md)
 
-Reverse both widths and reports. Each gap is a window. Agreement is for every duration and the entire joint law. Direction refers to the observed record, separately from thermodynamic dissipation. Sharpness permits unresolved groups of jumps. The trial law fixes the source and horizon and takes efficiency to zero. Its constants do not promise practical detection.
+Reverse both widths and reports. Each gap is a window. Agreement is for every duration and the entire joint law. Direction refers to the observed record, separately from thermodynamic dissipation. Sharpness permits unresolved groups of jumps. The trial law fixes the source and horizon and takes efficiency to zero. For one uninterrupted record the duration grows as efficiency falls, and the theorem assumes faithful exponential relaxation. The three-level chain needs time of order η⁻¹⁵ without background and η⁻³⁰ with fixed positive background. Neither set of constants promises practical detection.

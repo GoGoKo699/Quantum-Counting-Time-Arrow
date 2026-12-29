@@ -2,6 +2,8 @@
 
 Short sequences of count windows can agree exactly in both time directions. This agreement limits how much information survives independent losses, even if the detector keeps every surviving timestamp.
 
+The [uninterrupted-record theorem](uninterrupted.md) gives the corresponding duration bound for a single run of a primitive source. The proof here allows nonmixing sources with fresh independent starts.
+
 ## Fixed-horizon testing theorem
 
 Take a stationary simple point process with one recorded channel. Each trial starts independently in stationarity and lasts a fixed time $`T\gt0`$. The equally likely hypotheses are the forward law and the law obtained by reflecting all times about $`T/2`$. The direction stays the same across trials. Retain each event independently with probability $`\eta`$ and independently add homogeneous Poisson dark counts of rate $`\gamma`$.

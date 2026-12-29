@@ -30,4 +30,12 @@ Szász already constructed non-Poisson processes with independent Poisson counts
 
 [Last and Penrose](https://stoch.math.kit.edu/img/Last/lastpenrose2017.pdf), Chapters 4 and 5, give the point-process background on factorial measures, Janossy measures and thinning. The [statistical result](../science/loss.md) uses those objects to bound information even with every surviving time recorded. It identifies the effect of the first distinguishing order on trials, including a background rate that can change with efficiency.
 
+## One long trajectory
+
+[Roldán and Parrondo](https://arxiv.org/abs/1004.2831) use forward and reversed stationary trajectories to bound dissipation. [Dressel and colleagues](https://arxiv.org/abs/1610.03818) use likelihoods to study a continuously measured qubit. The [duration theorem](../science/uninterrupted.md) tests the direction of an unmarked click record. Its reverse model represents reflection of the observed times.
+
+The prediction argument uses standard jump-history weights from [Landi and colleagues, Section VI.B](https://arxiv.org/pdf/2303.04270#page=36). The paired row spaces refine [van Handel's observable-space construction](https://arxiv.org/pdf/0709.2216#page=15) by the number of counted insertions. [Jiao, Venkat and Weissman](https://arxiv.org/abs/1704.05199) discuss the relationship between relative entropy and mismatched prediction for counting observations. Here the relative entropy formula follows directly from conditional waiting times when the background is positive.
+
+The extra step for [one uninterrupted run](../science/uninterrupted.md#uniform-bounds-in-time) is a bound on prediction discrepancies uniform in the length of the observed past. It connects cancellations in successive factorial orders to a testing duration under loss. At zero background it uses a coupling that allows one predictor to assign zero probability to a history. On the experimental side the same factorial statistic is repeated on consecutive blocks, with covariance controlled by the unconditional relaxation.
+
 These comparisons delimit the contributions relative to the works above. They do not establish exhaustive priority.

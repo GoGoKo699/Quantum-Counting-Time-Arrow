@@ -23,6 +23,7 @@ The review connects the state of a source, the clicks a detector sees and the st
 - **III.A and III.D.1** connect current correlations with pairs of jump times. They help explain why a two-point measurement can miss an asymmetry.
 - **IV.A, especially equations (114)–(116)** weights jumps by a counting field. This is the starting equation for the project. Section IV.A.3 gives the classical counterpart.
 - **V.B** turns operator evolution into matrix multiplication. This makes memory dimension visible in the proof.
+- **VI.B and VI.B.1** give the probability of a jump history and explain stationarity. Keep the final interval without a jump when forming a likelihood.
 
 The review supplies the counting formalism. The arguments about the minimum number of windows, the first distinguishing factorial moment and the cost of detection under loss are developed in the linked science pages.
 
@@ -126,5 +127,17 @@ Consider a qutrit with d = 3 and D = 9. Three sources illustrate how the two lim
 - The [long chain](../science/moment-order.md#seeing-the-difference-with-two-totals) needs just two windows. Selecting eight distinct clicks in the first and seven in the second reveals its fifteenth-order signal. It has the steepest costs, η⁻¹⁵ and η⁻³⁰.
 
 These comparisons fix the source, trial duration and target error strictly between zero and one half. Each trial starts independently in stationarity with the same unknown direction. The dark process is independent and homogeneous Poisson. In fixed time units, if its bounded rate is γ, the trial cost scales as the qth power of **(η + γ) / η²** as efficiency falls toward zero. Constants can depend strongly on the source and the horizon. Neither the window count nor the exponent alone tells us whether a particular detector has enough data.
+
+## From repeated trials to one long run
+
+**M29–M30** · [One uninterrupted record](../science/uninterrupted.md) · [Why relaxation matters](../science/uninterrupted.md#why-relaxation-matters)
+
+Imagine leaving the qutrit counter on all night. Divide the record into pairs of short consecutive windows. If one pair has counts 9 and 7, its contribution to the chain statistic is $`(9)_8(7)_7=9!\,7!`$. With counts 7 and 9 it contributes zero. Multiplying by falling factorials counts all choices of the selected clicks. The example distinguishes a pair of count patterns. A direction emerges from the **mean** over many blocks.
+
+A large count in one block can change our prediction for the next. The unconditional dynamics erase this influence exponentially with the intervening time. Consequently the variance of an average still decreases in inverse proportion to the number of blocks. This step needs a property of the source in addition to stationarity.
+
+Could a predictor using the precise click times do better? Run one model of the source in each direction, updating both from the same observed past. In the language of Section VI.B, divide each unnormalized conditional state by its trace to obtain the normalized predictor. The predicted click rate is the background plus efficiency times the conditional signal rate. A difference in those two predictions is useful evidence.
+
+The [filter argument](../science/uninterrupted.md#why-each-missing-correlation-costs-a-factor) starts with questions about future clicks. Updating a question about one future click introduces a question involving two. Agreement of stationary correlations through order fourteen makes the lower orders cancel. Relaxation limits how long any earlier difference still matters. Together these facts bound the predictive advantage even over an entire night. The fifteenth-order example costs the same powers of efficiency in observation time as it did in independent trials.
 
 [Thirty milestones](MILESTONES.md) · [Return to the project](../README.md)

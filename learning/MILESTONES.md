@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Counting bridge](COUNTING_BRIDGE.md) · [Observation model](../science/model.md)
 
-A detector stores totals for adjacent windows. How many totals must it preserve before a time direction can show up? How often would it have to repeat the experiment?
+A detector stores totals for adjacent windows. How many totals must it preserve before a time direction can show up? How often would it have to repeat the experiment, or how long could it run without a restart?
 
 The first ten milestones build a single model from a click, a hidden state and a choice of windows. The next twenty explain how memory limits both the number of windows and the order of the first distinguishing moment, how different sources attain those limits and what independent losses cost. The last step brings these together for a qutrit.
 
@@ -184,14 +184,14 @@ Builds on M27 · [Testing theorem](../science/loss.md#fixed-horizon-testing-theo
 
 ### M29 · When do window counts match the timestamp limit?
 
-Find a nonzero order-q coefficient on one fixed schedule. Use a rare count pattern for weak background or a bounded generating statistic for background bounded away from zero. The witness condition determines when the lower bound is attained.
+Find a nonzero order-q coefficient on one fixed schedule. Use a rare count pattern for weak background or a bounded generating statistic for background bounded away from zero. For one uninterrupted run, replace independent repetitions by consecutive blocks and explain how exponential relaxation controls the covariance of their factorial counts.
 
-Builds on M22, M24 and M28 · [Thinned source](../science/sources.md#what-survives-thinning) and [matching tests](../science/loss.md#when-a-prescribed-count-schedule-attains-the-bound)
+Builds on M22, M24 and M28 · [Thinned source](../science/sources.md#what-survives-thinning) and [matching tests](../science/loss.md#when-a-prescribed-count-schedule-attains-the-bound) · [Consecutive blocks](../science/uninterrupted.md#achievability-without-restarts)
 
 ### M30 · What could a qutrit detector actually establish?
 
-Compare three nine-coordinate sources. One needs six windows and has a seventh-order signal. A second passes every two-window Poisson test and shows a fourth-order signal in three windows. A third reveals a fifteenth-order signal in only two windows. Explain which example needs the most repetitions at low efficiency and why.
+Compare three nine-coordinate sources. One needs six windows and has a seventh-order signal. A second passes every two-window Poisson test and shows a fourth-order signal in three windows. A third reveals a fifteenth-order signal in only two windows. Explain why the last example needs the longest observation even with full timestamps. Connect the two predictors on a shared history to the first unequal correlation. Contrast an exponentially relaxing source with a stationary mixture whose hidden class never changes.
 
-Builds on M14, M17, M22, M24, M26 and M29 · [Reversal examples](../science/sources.md#what-survives-thinning) · [Poisson examples](../science/poisson.md#sharp-threshold) · [Factorial order](../science/moment-order.md) · [Detection cost](../science/loss.md#applying-the-criterion)
+Builds on M14, M17, M22, M24, M26 and M29 · [Reversal examples](../science/sources.md#what-survives-thinning) · [Poisson examples](../science/poisson.md#sharp-threshold) · [Factorial order](../science/moment-order.md) · [Detection cost](../science/loss.md#applying-the-criterion) · VI.B.1 · [One uninterrupted record](../science/uninterrupted.md)
 
 [Counting bridge](COUNTING_BRIDGE.md) · [Back to the project](../README.md)
